@@ -12,7 +12,7 @@ const useDataManager = (url) => {
         finallyCallback = () => {},
     ) => {
         try {
-            if (schangeStatus) setStatus('loading');
+            if (changeStatus) setStatus('loading');
             const result = await request(url);
             setData(result.data);
             if (changeStatus) setStatus('loaded');
