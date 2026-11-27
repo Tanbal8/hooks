@@ -6,19 +6,20 @@ const useDataManager = (url) => {
     const [status, setStatus] = useState('idle');
 
     const load = async (
+        changeStatus = true,
         successCallback = () => {},
         failCallback = () => {},
         finallyCallback = () => {},
     ) => {
         try {
-            setStatus('loading');
+            if (schangeStatus) setStatus('loading');
             const result = await request(url);
             setData(result.data);
-            setStatus('loaded');
+            if (changeStatus) setStatus('loaded');
             successCallback(result.data);
         }
         catch (error) {
-            setStatus('failed');
+            if (changeStatus) setStatus('failed');
             failCallback(error);
             throw error;
         }
@@ -41,7 +42,7 @@ const useDataManager = (url) => {
                 },
                 body: JSON.stringify(data),
             });
-            load();
+            await load(false);
             successCallback(result);
             return result;
         }
@@ -70,7 +71,7 @@ const useDataManager = (url) => {
                 },
                 body: JSON.stringify(newData),
             });
-            load();
+            await load(false);
             successCallback(result);
             return result;
         }
@@ -97,7 +98,7 @@ const useDataManager = (url) => {
                 },
                 body: JSON.stringify(updates),
             });
-            load();
+            await load(false);
             successCallback(result);
             return result;
         }
@@ -124,7 +125,7 @@ const useDataManager = (url) => {
                 },
                 body: JSON.stringify(id),
             });
-            load();
+            await load(false);
             successCallback(result);
             return result;
         }
