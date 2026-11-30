@@ -1,13 +1,6 @@
-import useDataManager from "./data-manager/useDataManager";
-import useLocalStorage from "./data-manager/useLocalStorage";
-import useClickOutside from "./event/useClickOutside";
-import useInputBlur from "./event/useInputBlur";
-import useQueryParams from './useQueryParams';
-
-export {
-    useDataManager,
-    useLocalStorage,
-    useClickOutside,
-    useInputBlur,
-    useQueryParams,
-};
+export { useDataManager } from "./data-manager/useDataManager";
+export { useNestedDataManager } from "./data-manager/useNestedDataManager";
+export { useLocalStorage } from "./data-manager/useLocalStorage";
+export { useClickOutside } from "./event/useClickOutside";
+export { useInputBlur } from "./event/useInputBlur";
+export { useQueryParams } from './useQueryParams';
