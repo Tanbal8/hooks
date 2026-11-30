@@ -155,4 +155,4 @@ const useDataManager = (url) => {
     }];
 }
 
-export default useDataManager;
+export default { useDataManager };

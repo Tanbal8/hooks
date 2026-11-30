@@ -185,4 +185,4 @@ const useQueryParams = (initialState = {}, keys = {}, options = {}) => {
     }, state, setState];
 }
 
-export default useQueryParams;
+export default { useQueryParams };

@@ -100,4 +100,4 @@ const useNestedDataManager = (url) => {
     }];
 }
 
-export default useNestedDataManager;
+export { useNestedDataManager };
