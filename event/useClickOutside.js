@@ -21,4 +21,4 @@ const useClickOutside = (
     return ref;
 }
 
-export default { useClickOutside };
+export { useClickOutside };

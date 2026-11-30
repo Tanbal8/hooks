@@ -42,4 +42,4 @@ const useInputBlur = (
     return ref;
 }
 
-export default { useInputBlur };
+export { useInputBlur };
